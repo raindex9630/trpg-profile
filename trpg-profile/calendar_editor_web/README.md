@@ -23,13 +23,12 @@
 2. このブラウザーに有効な所有者Cookieがなければ、Cloudflare Accessが初回ログインを求める。
 3. 許可されたメールアドレスなら、365日有効の所有者Cookieを発行して編集画面を開く。
 4. 編集画面がPages Functionへ読込を依頼する。
-5. FunctionがGitHubから trpg-profile/data/calendar.json を取得する。
+5. FunctionがGitHubの calendar-data ブランチから trpg-profile/data/calendar.json を取得する。
 6. 画面内で編集し、「GitHubへ保存」を押す。
-7. FunctionがGitHubへ新しいコミットを作る。
-8. GitHubへのpushをきっかけに、既存の公開Pagesが再デプロイされる。
-9. 公開 calendar.html に変更が反映される。
+7. Functionが calendar-data ブランチへ新しいコミットを作る。
+8. 公開 calendar.html を再読み込みし、専用ブランチのJSONから変更を表示する。
 
-「GitHubへ保存」が成功した時点ではGitHubへのコミットまで完了しています。公開サイトへの反映は、既存Pagesの再デプロイ完了後です。
+予定・月メモの保存先は `calendar-data`、プロフィールと編集サイトのソースは `main` です。Web保存だけでは `main` が進まないため、ローカルのプロフィール更新前に予定をFetch／Pullする必要はありません。保存コミットには `[skip ci]` を付け、Pagesの再デプロイを省略します。公開ページは専用ブランチのJSONを直接取得します。
 
 ### 安全のための仕組み
 
@@ -59,7 +58,8 @@
 | --- | --- |
 | GitHub所有者 | raindex9630 |
 | GitHubリポジトリ | trpg-profile |
-| 本番ブランチ | main |
+| ソースの本番ブランチ | main |
+| 予定・月メモの保存ブランチ | calendar-data |
 | GitHub上のJSONパス | trpg-profile/data/calendar.json |
 | CloudflareのRoot directory | trpg-profile/calendar_editor_web |
 | Build output directory | public |
@@ -70,6 +70,10 @@
 | Preview用Access AUD | 設定途中で確認する |
 
 GitHub連携時にCloudflareが trpg-profile フォルダ内をリポジトリルートとして表示する場合だけ、Root directoryは calendar_editor_web になります。通常、このリポジトリの現在の配置では trpg-profile/calendar_editor_web です。
+
+### 予定データの準備
+
+既存の `calendar-data` ブランチにある `trpg-profile/data/calendar.json` を使用します。新しく同じ構成を用意する場合は、GitHubで `calendar-data` ブランチを作り、そのパスへversion 1形式のJSONを配置します。初回コミットのメッセージも `[skip ci]` から始めます。公開 `calendar.js` のJSON取得先は、このリポジトリの `calendar-data` ブランチです。
 
 ## 1. 先にローカルで画面を確認する
 
@@ -92,7 +96,7 @@ http://127.0.0.1:8788
 
 - 通常時は閲覧用と同じ月間カレンダーが全面表示される。
 - 年月・月移動ボタン・凡例は中央3段、最終更新日時は右上に表示される。PCの文字サイズ、種別色、土日祝の色、枠と月メモの寸法は公開閲覧画面に合わせている。
-- 既存の data/calendar.json の予定が見える。
+- ローカル確認用の data/calendar.json があればその予定、なければ calendar-data ブランチの予定が見える。
 - カレンダー上でホイールを1段回すごとに、待ち時間なく1か月ずつ連続して移動する。大きく回した入力では入力量に応じて複数月を移動する。
 - 「＋ セッション追加」で左編集パネルが開き、カレンダーが右へ縮小される。
 - 新規追加で最後の日付の選択を外すと左編集パネルが閉じる。名前・時刻などを入力済みの場合は破棄確認が表示され、キャンセルすると日付と入力内容が維持される。
@@ -311,7 +315,7 @@ Cloudflare公式:
 | GITHUB_TOKEN | Secret | 手順2で作ったfine-grained token |
 | GITHUB_OWNER | Variable | raindex9630 |
 | GITHUB_REPO | Variable | trpg-profile |
-| GITHUB_BRANCH | Variable | main |
+| GITHUB_CALENDAR_BRANCH | Variable | calendar-data（省略時も同じ） |
 | GITHUB_CALENDAR_PATH | Variable | trpg-profile/data/calendar.json |
 | CF_ACCESS_TEAM_DOMAIN | Variable | https://team-name.cloudflareaccess.com |
 | CF_ACCESS_AUD | Variable | Production用applicationのAUD |
@@ -324,15 +328,17 @@ Cloudflare公式:
 | GITHUB_TOKEN | Secret | 同じfine-grained token |
 | GITHUB_OWNER | Variable | raindex9630 |
 | GITHUB_REPO | Variable | trpg-profile |
-| GITHUB_BRANCH | Variable | main |
+| GITHUB_CALENDAR_BRANCH | Variable | calendar-data（省略時も同じ） |
 | GITHUB_CALENDAR_PATH | Variable | trpg-profile/data/calendar.json |
 | CF_ACCESS_TEAM_DOMAIN | Variable | Productionと同じteam domain |
 | CF_ACCESS_AUD | Variable | Preview用applicationのAUD |
 | ALLOWED_EMAIL | Secret推奨 | Productionと同じメールアドレス |
 
-この簡単な構成では、Preview URLから保存してもmainの同じcalendar.jsonへコミットします。Previewを画面確認専用にするか、保存する場合は本番データが変わることを理解した上で使ってください。
+この構成では、Preview URLから保存しても `calendar-data` の同じJSONへ保存します。Previewで実保存する場合も本番予定を更新します。
 
-Previewを完全に分離したい場合は、GitHubに検証専用ブランチを作り、Preview環境のGITHUB_BRANCHだけをそのブランチ名へ変更します。ブランチが存在しない状態では読込に失敗します。
+Previewの保存先を分ける場合は、GitHubに検証専用ブランチとJSONを作り、Preview環境の `GITHUB_CALENDAR_BRANCH` にそのブランチ名を指定します。
+
+既存の `GITHUB_BRANCH=main` は新しい保存処理で参照しません。`GITHUB_CALENDAR_BRANCH` の省略で専用ブランチを使用するため、移行時のCloudflare環境変数の変更は不要です。`GITHUB_CALENDAR_BRANCH=main` は設定エラーとして停止します。
 
 環境変数を保存したら、新しいデプロイに反映させます。
 
@@ -370,7 +376,7 @@ Cloudflare公式:
 - 登録済みセッションと予定が表示される。
 - 同じ日に複数予定がある場合、対象の予定カードを直接選べる。
 
-ここでGitHubエラーが出る場合は、GITHUB_TOKEN、GITHUB_OWNER、GITHUB_REPO、GITHUB_BRANCH、GITHUB_CALENDAR_PATHを見直します。
+ここでGitHubエラーが出る場合は、GITHUB_TOKEN、GITHUB_OWNER、GITHUB_REPO、GITHUB_CALENDAR_BRANCH、GITHUB_CALENDAR_PATHを確認します。
 
 ### 6-3. 実際の保存を確認する
 
@@ -380,11 +386,10 @@ Cloudflare公式:
 2. 月メモを少し変更する。
 3. 「月メモを保存」を押す。
 4. 「GitHubへ保存しました」と表示されることを確認する。
-5. GitHubで trpg-profile/data/calendar.json を開く。
+5. GitHubの calendar-data ブランチで trpg-profile/data/calendar.json を開く。
 6. 新しいコミットが作られ、updated_atが日本時間で更新されたことを確認する。
-7. 既存の公開PagesプロジェクトのDeploymentsを開く。
-8. mainのpushによる新しいデプロイが成功するまで待つ。
-9. 公開サイト https://trpg-profile.pages.dev/calendar.html を再読込し、変更を確認する。
+7. mainのコミットが保存前と同じことを確認する。
+8. 公開サイト https://trpg-profile.pages.dev/calendar.html を再読込し、変更を確認する。
 
 テスト用の文言が不要なら、編集画面で元の内容へ戻してもう一度保存します。GitHub履歴には両方のコミットが残ります。
 
@@ -468,7 +473,7 @@ UndoやRedoは画面内の編集中データへ適用されます。GitHubへ反
 | EMAIL_NOT_ALLOWED | JWTのメールと許可メールが不一致 | Access policyのEmailsとALLOWED_EMAIL |
 | GITHUB_CONFIG_ERROR | GitHub用変数が不足または不正 | GITHUB_TOKEN、OWNER、REPO、BRANCH、CALENDAR_PATH |
 | GITHUB_AUTH_FAILED | トークンが無効または権限不足 | tokenの期限、Resource owner、対象repo、Contents Read and write |
-| GITHUB_FILE_NOT_FOUND | branchかファイルパスが違う | mainとtrpg-profile/data/calendar.json |
+| GITHUB_FILE_NOT_FOUND | branchかファイルパスが違う | calendar-dataとtrpg-profile/data/calendar.json |
 | CALENDAR_JSON_INVALID | GitHub上のJSONが構文エラー | GitHubでcalendar.jsonの直近変更を確認 |
 | CALENDAR_DATA_INVALID | JSON形式は読めるがデータ仕様違反 | エラー詳細、タグ、日付、時刻、必須項目 |
 | SHA_CONFLICT / HTTP 409 | 読込後に別の更新が入った | JSON退避後に最新版を再読込 |
@@ -499,21 +504,21 @@ Access applicationを作り直した場合はAUDも変わるため、CF_ACCESS_A
 
 編集画面には、すでにGitHubへ保存したコミットを直接巻き戻す機能はありません。GitHubの履歴がバックアップになります。
 
-1. GitHubで trpg-profile/data/calendar.json を開く。
+1. GitHubの calendar-data ブランチで trpg-profile/data/calendar.json を開く。
 2. Historyから戻したい直前の内容を確認する。
 3. GitHubのRevert機能を使うか、その内容を編集画面で再入力して保存する。
-4. 公開Pagesの再デプロイ完了を確認する。
+4. 公開 calendar.html を再読み込みして内容を確認する。
 
 Revert操作も新しいコミットとして残ります。
 
-## 12. ローカル管理アプリと併用するとき
+## 12. ローカルのプロフィールとの分離
 
-Web編集後の正本はGitHub上の trpg-profile/data/calendar.json です。
+Web編集後の正本はGitHubの `calendar-data` ブランチ上の `trpg-profile/data/calendar.json` です。プロフィールの `main` は予定データを追跡せず、ローカルの同名ファイルは `.gitignore` で確認用に保持します。
 
-- Web版とPySide6ローカル版を同時に編集しない。
-- ローカル版を使う前に、GitHubから最新のcalendar.jsonを取得する。
-- 古いローカルJSONを保存してpushすると、Web版の変更を上書きする可能性がある。
-- ローカル版にはクラウド同期機能がない。
+- 公開予定はWeb編集サイトから保存する。
+- プロフィールの変更は `main` へコミット・pushする。
+- ローカル管理アプリとプレビューの保存内容は、ローカル確認用として扱う。
+- 予定データの履歴は `calendar-data` ブランチで確認する。
 
 ## 13. 更新後の開発者向け確認
 
@@ -565,17 +570,17 @@ npm testでは、共通データロジック、実署名したテストJWT、iss
 - [ ] GITHUB_TOKENをSecretへ登録した
 - [ ] tokenの対象repoがtrpg-profileだけになっている
 - [ ] token権限がContents Read and writeだけになっている
-- [ ] GitHub上のパスがtrpg-profile/data/calendar.jsonになっている
+- [ ] calendar-dataブランチのパスがtrpg-profile/data/calendar.jsonになっている
 - [ ] 実際の読込とテスト保存に成功した
 - [ ] GitHubにコミットが作られた
-- [ ] 既存の公開Pagesが再デプロイされた
+- [ ] 予定の保存でmainのコミットが進まない
 - [ ] 公開calendar.htmlへ変更が反映された
 
 ## 既知の制約
 
 - GitHub Contents APIで1つのJSONファイルを更新する構成で、データベースや自動マージはない。
-- Preview環境をmainへ向けた場合、Previewからの保存も本番データを変更する。
-- 保存後の公開反映時間は、既存の公開Pagesプロジェクトのデプロイ時間に依存する。
+- Preview環境もcalendar-dataへ向けた場合、Previewからの保存は本番データを変更する。
+- 公開カレンダーはGitHub RawからJSONを取得するため、通信障害やGitHub側のキャッシュにより取得失敗・反映の遅れが生じる場合がある。
 - Access、Secret、GitHub tokenの作成と実デプロイは、CloudflareとGitHubの管理画面で行う必要がある。
 - 長期Cookieは最終発行から365日で失効し、利用中は24時間ごとに期限を365日後へ更新する。Cookie削除、別ブラウザー、ブラウザー側の保存制限、GITHUB_TOKEN更新でも再ログインが必要になる。
 - 長期Cookieの個別端末失効は行わない。管理メニューでは現在のブラウザーだけをログアウトし、全端末を失効する場合はGITHUB_TOKENを更新して再デプロイする。

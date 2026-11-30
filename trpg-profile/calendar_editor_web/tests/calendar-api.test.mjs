@@ -19,9 +19,11 @@ import {
 } from "../functions/_middleware.js";
 import {
   MAX_BODY_BYTES,
+  DEFAULT_CALENDAR_BRANCH,
   createCalendarApi,
   decodeBase64Utf8,
   encodeBase64Utf8,
+  githubConfiguration,
 } from "../functions/api/calendar.js";
 import { emptyData } from "../public/calendar-core.js";
 
@@ -265,6 +267,24 @@ test("GETはGitHubからdataとshaだけを返す", async () => {
   assert.equal(JSON.stringify(result.body).includes(ENV.GITHUB_TOKEN), false);
   assert.equal(fetchCalls.length, 1);
   assert.match(String(fetchCalls[0][0]), /\/contents\/trpg-profile\/data\/calendar\.json/);
+  assert.equal(new URL(fetchCalls[0][0]).searchParams.get("ref"), "calendar-data");
+});
+
+test("既存のGITHUB_BRANCH=mainでもカレンダー専用ブランチを使用する", () => {
+  assert.equal(DEFAULT_CALENDAR_BRANCH, "calendar-data");
+  assert.equal(githubConfiguration(ENV).branch, "calendar-data");
+  assert.equal(githubConfiguration({ ...ENV, GITHUB_CALENDAR_BRANCH: "calendar-preview" }).branch, "calendar-preview");
+});
+
+test("カレンダー保存先へmainを指定した場合はGitHubへの通信前に停止する", async () => {
+  let calls = 0;
+  const handler = createCalendarApi({ fetch: async () => { calls += 1; return githubFile(); } });
+  for (const request of [new Request("https://editor.example.com/api/calendar"), putRequest({ baseSha: SHA, data: validData() })]) {
+    const result = await responseJson(await handler(context(request, { ...ENV, GITHUB_CALENDAR_BRANCH: "main" })));
+    assert.equal(result.status, 500);
+    assert.equal(result.body.error.code, "GITHUB_CONFIG_ERROR");
+  }
+  assert.equal(calls, 0);
 });
 
 test("不正JSONを拒否する", async () => {
@@ -323,6 +343,9 @@ test("SHA一致時だけGitHub更新し、JST・UTF-8・インデント・末尾
   assert.equal(result.body.data.updated_at, "2026-09-05 00:05");
   assert.equal(calls.length, 2);
   const githubPut = JSON.parse(calls[1].options.body);
+  assert.equal(new URL(calls[0].url).searchParams.get("ref"), "calendar-data");
+  assert.equal(githubPut.branch, "calendar-data");
+  assert.match(githubPut.message, /^\[skip ci\]/);
   const savedText = decodeBase64Utf8(githubPut.content);
   assert.match(savedText, /\n  "calendar_name"/);
   assert.equal(savedText.endsWith("\n"), true);

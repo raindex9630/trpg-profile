@@ -150,7 +150,7 @@ if (typeof module !== "undefined" && module.exports) {
 
     if (typeof document === "undefined") return;
 
-    const DATA_URL = `data/calendar.json?v=${Date.now()}`;
+    const DATA_URL = `https://raw.githubusercontent.com/raindex9630/trpg-profile/calendar-data/trpg-profile/data/calendar.json?v=${Date.now()}`;
     const PUBLIC_SHARE_URL = "https://trpg-profile.pages.dev/calendar.html";
     const BACKUP_DATE_SUFFIX = "￤予備日";
     const OWNER_MODE_STORAGE_KEY = "trpg-calendar-owner-mode-v1";

@@ -6,6 +6,7 @@ import {
 const MAX_BODY_BYTES = 256 * 1024;
 const GITHUB_API_VERSION = "2022-11-28";
 const DEFAULT_CALENDAR_PATH = "trpg-profile/data/calendar.json";
+const DEFAULT_CALENDAR_BRANCH = "calendar-data";
 
 class CalendarApiError extends Error {
   constructor(status, code, message, details) {
@@ -54,11 +55,14 @@ function githubConfiguration(env) {
     token: String(env.GITHUB_TOKEN || "").trim(),
     owner: String(env.GITHUB_OWNER || "").trim(),
     repo: String(env.GITHUB_REPO || "").trim(),
-    branch: String(env.GITHUB_BRANCH || "").trim(),
+    branch: String(env.GITHUB_CALENDAR_BRANCH || DEFAULT_CALENDAR_BRANCH).trim(),
     path: String(env.GITHUB_CALENDAR_PATH || DEFAULT_CALENDAR_PATH).trim(),
   };
   if (Object.values(values).some((value) => !value)) {
     throw new CalendarApiError(500, "GITHUB_CONFIG_ERROR", "GitHub保存設定が不足しています。");
+  }
+  if (values.branch === "main") {
+    throw new CalendarApiError(500, "GITHUB_CONFIG_ERROR", "カレンダー専用の保存ブランチを指定してください。");
   }
   if (values.path.startsWith("/") || values.path.split("/").some((part) => !part || part === "." || part === "..")) {
     throw new CalendarApiError(500, "GITHUB_CONFIG_ERROR", "GitHub保存設定が不正です。");
@@ -161,7 +165,7 @@ async function updateGithubCalendar(config, sha, serializedData, fetchImpl) {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        message: "卓予定カレンダーをWeb編集",
+        message: "[skip ci] 卓予定カレンダーをWeb編集",
         content: encodeBase64Utf8(serializedData),
         sha,
         branch: config.branch,
@@ -262,6 +266,7 @@ function createCalendarApi(options = {}) {
 const onRequest = createCalendarApi();
 
 export {
+  DEFAULT_CALENDAR_BRANCH,
   DEFAULT_CALENDAR_PATH,
   CalendarApiError,
   MAX_BODY_BYTES,

@@ -20,6 +20,9 @@ calendar_editor_web/.dev.vars
 calendar_editor_web/.env
 calendar_editor_web/.env.*
 
+# Calendar schedules are maintained on the calendar-data branch
+data/calendar.json
+
 # Local project notes for cross-chat work
 AGENTS.md
 PROJECT_STRUCTURE.md

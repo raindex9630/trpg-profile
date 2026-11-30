@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 const projectRoot = fileURLToPath(new URL("..", import.meta.url));
 const publicRoot = join(projectRoot, "public");
 const sourceCalendarPath = fileURLToPath(new URL("../../data/calendar.json", import.meta.url));
+const publicCalendarUrl = "https://raw.githubusercontent.com/raindex9630/trpg-profile/calendar-data/trpg-profile/data/calendar.json";
 const port = Number(process.env.CALENDAR_EDITOR_PREVIEW_PORT || 8788);
 const host = "127.0.0.1";
 const MIME = {
@@ -16,7 +17,18 @@ const MIME = {
   ".json": "application/json; charset=utf-8",
 };
 
-let calendar = JSON.parse(await readFile(sourceCalendarPath, "utf8"));
+async function loadCalendar() {
+  try {
+    return JSON.parse(await readFile(sourceCalendarPath, "utf8"));
+  } catch (error) {
+    if (error.code !== "ENOENT") throw error;
+  }
+  const response = await fetch(`${publicCalendarUrl}?v=${Date.now()}`, { cache: "no-store" });
+  if (!response.ok) throw new Error(`Calendar preview data: HTTP ${response.status}`);
+  return response.json();
+}
+
+let calendar = await loadCalendar();
 let sha = createHash("sha1").update(JSON.stringify(calendar)).digest("hex");
 
 function json(response, status = 200) {
