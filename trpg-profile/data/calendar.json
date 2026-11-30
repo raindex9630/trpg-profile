@@ -1,0 +1,2954 @@
+{
+  "version": 1,
+  "calendar_name": "卓予定カレンダー",
+  "description": "GM・PL予定と、仮押さえ・参加不可の日を共有しています。",
+  "updated_at": "2026-11-30 18:28",
+  "monthly_notes": {
+    "2026-08": "×",
+    "2026-09": "×",
+    "2026-10": "×",
+    "2026-11": "×",
+    "2026-12": "えっこく継続orすべifのみ⭕️",
+    "2027-01": "×",
+    "2027-04": "×",
+    "2027-05": "ヴィジェル2陣？　原稿ある\nわたさつ",
+    "2027-06": "ヴィジェル2陣？",
+    "2027-09": "2027年いっぱいまでなるべく長め新規×　別でしたいことある　因シとサシキシは行かせて",
+    "2027-02": "×",
+    "2027-07": "×",
+    "2027-08": "アンティキティラ"
+  },
+  "events": [
+    {
+      "id": "ebf18fc4ddde",
+      "session_id": "0849e105c62b",
+      "title": "NOBODY*2",
+      "tag": "PL",
+      "dates": [
+        "2026-09-01"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "25:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "c12a1a071590",
+      "session_id": "0849e105c62b",
+      "title": "NOBODY*2",
+      "tag": "PL",
+      "dates": [
+        "2026-09-02"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "25:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "20c29697e27d",
+      "session_id": "0849e105c62b",
+      "title": "NOBODY*2",
+      "tag": "PL",
+      "dates": [
+        "2026-09-06"
+      ],
+      "all_day": false,
+      "start_time": "13:00",
+      "end_time": "24:30",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "day"
+    },
+    {
+      "id": "c9420ac87433",
+      "session_id": "0849e105c62b",
+      "title": "NOBODY*2",
+      "tag": "PL",
+      "dates": [
+        "2026-09-08"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "25:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "a5d0aa46190a",
+      "session_id": "0849e105c62b",
+      "title": "NOBODY*2",
+      "tag": "PL",
+      "dates": [
+        "2026-09-09"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "25:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "7212423c24f8",
+      "session_id": "0849e105c62b",
+      "title": "NOBODY*2",
+      "tag": "PL",
+      "dates": [
+        "2026-09-15"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "25:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "857aa582cbd1",
+      "session_id": "0849e105c62b",
+      "title": "NOBODY*2",
+      "tag": "PL",
+      "dates": [
+        "2026-09-16"
+      ],
+      "all_day": false,
+      "start_time": "22:00",
+      "end_time": "25:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "66226d3363d6",
+      "session_id": "76571bd30c5d",
+      "title": "MAGGY 889￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-09-03"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "af69688bdf49",
+      "session_id": "76571bd30c5d",
+      "title": "MAGGY 889￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-09-04"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "31f69e956de9",
+      "session_id": "76571bd30c5d",
+      "title": "MAGGY 889￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-09-07"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "00e30d292cdc",
+      "session_id": "76571bd30c5d",
+      "title": "MAGGY 889￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-09-10"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "adb523c29712",
+      "session_id": "76571bd30c5d",
+      "title": "MAGGY 889￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-09-11"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "429d6553aeac",
+      "session_id": "76571bd30c5d",
+      "title": "MAGGY 889￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-09-14"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "40ece9edb8bd",
+      "session_id": "40ece9edb8bd",
+      "title": "夜×",
+      "tag": "×",
+      "dates": [
+        "2026-09-18"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "f1c980ded629",
+      "session_id": "1932799623fa",
+      "title": "Vicx",
+      "tag": "PL",
+      "dates": [
+        "2026-09-22"
+      ],
+      "all_day": false,
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "day"
+    },
+    {
+      "id": "f9b269e6419b",
+      "session_id": "1932799623fa",
+      "title": "Vicx",
+      "tag": "PL",
+      "dates": [
+        "2026-09-23"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "4dd229578e3b",
+      "session_id": "833662224ab7",
+      "title": "BARABARADICAL￤2陣",
+      "tag": "GM",
+      "dates": [
+        "2026-09-17"
+      ],
+      "all_day": false,
+      "start_time": "20:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "988fd6430ff3",
+      "session_id": "833662224ab7",
+      "title": "BARABARADICAL￤2陣",
+      "tag": "GM",
+      "dates": [
+        "2026-09-19"
+      ],
+      "all_day": false,
+      "start_time": "16:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "day"
+    },
+    {
+      "id": "0566ec1d20c9",
+      "session_id": "a87065b68f1b",
+      "title": "MAGGY 889￤2陣",
+      "tag": "GM",
+      "dates": [
+        "2026-10-03"
+      ],
+      "all_day": false,
+      "start_time": "13:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "all_day"
+    },
+    {
+      "id": "a2b904124881",
+      "session_id": "a87065b68f1b",
+      "title": "MAGGY 889￤2陣",
+      "tag": "GM",
+      "dates": [
+        "2026-10-10"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "all_day"
+    },
+    {
+      "id": "7cd48fbfffd2",
+      "session_id": "7cd48fbfffd2",
+      "title": "×",
+      "tag": "×",
+      "dates": [
+        "2026-10-17"
+      ],
+      "all_day": true,
+      "start_time": "",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "all_day"
+    },
+    {
+      "id": "407ca2dc2af6",
+      "session_id": "407ca2dc2af6",
+      "title": "×",
+      "tag": "×",
+      "dates": [
+        "2026-10-18"
+      ],
+      "all_day": true,
+      "start_time": "",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "all_day"
+    },
+    {
+      "id": "e7d86f5a7904",
+      "session_id": "1dfb7303366d",
+      "title": "空の青さの掴み方",
+      "tag": "PL",
+      "dates": [
+        "2026-10-13"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "7d7d16ac690d",
+      "session_id": "1dfb7303366d",
+      "title": "空の青さの掴み方",
+      "tag": "PL",
+      "dates": [
+        "2026-10-14"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "04c0ab437eb3",
+      "session_id": "1dfb7303366d",
+      "title": "空の青さの掴み方",
+      "tag": "PL",
+      "dates": [
+        "2026-10-22"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "32e1c58ec1a5",
+      "session_id": "1dfb7303366d",
+      "title": "空の青さの掴み方",
+      "tag": "PL",
+      "dates": [
+        "2026-10-23"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "1a151698d722",
+      "session_id": "1dfb7303366d",
+      "title": "空の青さの掴み方",
+      "tag": "PL",
+      "dates": [
+        "2026-10-24"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "745a2260c88f",
+      "session_id": "1dfb7303366d",
+      "title": "空の青さの掴み方",
+      "tag": "PL",
+      "dates": [
+        "2026-10-26"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "ea88fe34fd2d",
+      "session_id": "1dfb7303366d",
+      "title": "空の青さの掴み方",
+      "tag": "PL",
+      "dates": [
+        "2026-10-29"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "4ab1724dc23f",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-11-05"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "aa675bb3d4d7",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-11-07"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "all_day"
+    },
+    {
+      "id": "f6f75f8bb8c4",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-11-10"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "ff02f973e6e7",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-11-16"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "f02abdeb5f4f",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-11-17"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "8097720884f6",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-11-19"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "dbdc1bf5d721",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-11-22"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "21:30",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "2bb235176cd4",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-11-23"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "a123e6931afa",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-11-24"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "87b5e025aac8",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-11-27"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "3b3b9b1d4c41",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-11-28"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "9f9a5e3cb488",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-11-30"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "393cb869c7a1",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-01"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "188bbbc07794",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-03"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "c602e11f34e6",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-05"
+      ],
+      "all_day": false,
+      "start_time": "16:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "all_day"
+    },
+    {
+      "id": "198ea9fd158c",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-07"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "6a700e4afc44",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-08"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "664dd33af2eb",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-10"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "5f6726063693",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-13"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "c625273807e2",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-14"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "505b571b7163",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-15"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "0146f8342b47",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-17"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "5532bbac9bfc",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-18"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "cddf6f32108a",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-19"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "6767037ed29f",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-20"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "b3aea3b5afc4",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-21"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "c59c4a840d6e",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-22"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "ee38c4ce82fe",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-23"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": true,
+      "blocked_period": "night"
+    },
+    {
+      "id": "cbf02749bfd5",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-25"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": true,
+      "blocked_period": "night"
+    },
+    {
+      "id": "00c2cfaeacd2",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-28"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": true,
+      "blocked_period": "night"
+    },
+    {
+      "id": "bda4ea77cf97",
+      "session_id": "c4e4308662d0",
+      "title": "MAGIC JEWEL￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-31"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": true,
+      "blocked_period": "night"
+    },
+    {
+      "id": "ceeeba0841c1",
+      "session_id": "22c2ad995ba3",
+      "title": "えっこく継続",
+      "tag": "仮押さえ",
+      "dates": [
+        "2026-11-01"
+      ],
+      "all_day": true,
+      "start_time": "",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "all_day"
+    },
+    {
+      "id": "18acaf77d809",
+      "session_id": "22c2ad995ba3",
+      "title": "えっこく継続",
+      "tag": "仮押さえ",
+      "dates": [
+        "2026-11-02"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "01ad395a00bd",
+      "session_id": "22c2ad995ba3",
+      "title": "えっこく継続",
+      "tag": "仮押さえ",
+      "dates": [
+        "2026-11-03"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "58a253178567",
+      "session_id": "22c2ad995ba3",
+      "title": "えっこく継続",
+      "tag": "仮押さえ",
+      "dates": [
+        "2026-11-04"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "a7270464205f",
+      "session_id": "22c2ad995ba3",
+      "title": "えっこく継続",
+      "tag": "仮押さえ",
+      "dates": [
+        "2026-11-06"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "768b2be4c76e",
+      "session_id": "22c2ad995ba3",
+      "title": "えっこく継続",
+      "tag": "仮押さえ",
+      "dates": [
+        "2026-11-09"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "7fb0270a45e3",
+      "session_id": "22c2ad995ba3",
+      "title": "えっこく継続",
+      "tag": "仮押さえ",
+      "dates": [
+        "2026-11-11"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "d385702ae597",
+      "session_id": "22c2ad995ba3",
+      "title": "えっこく継続",
+      "tag": "仮押さえ",
+      "dates": [
+        "2026-11-12"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "bed08c42c392",
+      "session_id": "22c2ad995ba3",
+      "title": "えっこく継続",
+      "tag": "仮押さえ",
+      "dates": [
+        "2026-11-13"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "454244514cee",
+      "session_id": "22c2ad995ba3",
+      "title": "えっこく継続",
+      "tag": "仮押さえ",
+      "dates": [
+        "2026-11-15"
+      ],
+      "all_day": true,
+      "start_time": "",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "all_day"
+    },
+    {
+      "id": "507ccae9936f",
+      "session_id": "22c2ad995ba3",
+      "title": "えっこく継続",
+      "tag": "仮押さえ",
+      "dates": [
+        "2026-11-20"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "0dfe6bfcc8d4",
+      "session_id": "22c2ad995ba3",
+      "title": "えっこく継続",
+      "tag": "仮押さえ",
+      "dates": [
+        "2026-12-02"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "0a08e8f4d04a",
+      "session_id": "22c2ad995ba3",
+      "title": "えっこく継続",
+      "tag": "仮押さえ",
+      "dates": [
+        "2026-12-04"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "8bca4666771b",
+      "session_id": "22c2ad995ba3",
+      "title": "えっこく継続",
+      "tag": "仮押さえ",
+      "dates": [
+        "2026-12-24"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "f448c0317175",
+      "session_id": "ff23ea68e139",
+      "title": "ハッピーエンドは君が殺した",
+      "tag": "PL",
+      "dates": [
+        "2027-01-06"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "25:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "a2821d25d1cd",
+      "session_id": "ff23ea68e139",
+      "title": "ハッピーエンドは君が殺した",
+      "tag": "PL",
+      "dates": [
+        "2027-01-07"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "25:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "ca9baea00bb4",
+      "session_id": "ff23ea68e139",
+      "title": "ハッピーエンドは君が殺した",
+      "tag": "PL",
+      "dates": [
+        "2027-01-13"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "25:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "12f01db5fb86",
+      "session_id": "ff23ea68e139",
+      "title": "ハッピーエンドは君が殺した",
+      "tag": "PL",
+      "dates": [
+        "2027-01-14"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "25:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "74a473589e38",
+      "session_id": "ff23ea68e139",
+      "title": "ハッピーエンドは君が殺した",
+      "tag": "PL",
+      "dates": [
+        "2027-01-20"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "25:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "fdd464bf1fc9",
+      "session_id": "17a8c094a7f5",
+      "title": "MAGGY 889￤3陣",
+      "tag": "GM",
+      "dates": [
+        "2027-01-17"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "fed1636eaed8",
+      "session_id": "17a8c094a7f5",
+      "title": "MAGGY 889￤3陣",
+      "tag": "GM",
+      "dates": [
+        "2027-01-23"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "fd9ca107593e",
+      "session_id": "17a8c094a7f5",
+      "title": "MAGGY 889￤3陣",
+      "tag": "GM",
+      "dates": [
+        "2027-01-24"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": true
+    },
+    {
+      "id": "39100208e405",
+      "session_id": "5aece6b001e8",
+      "title": "夜明けのヴィジェル￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2027-02-01"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "920ea7340354",
+      "session_id": "5aece6b001e8",
+      "title": "夜明けのヴィジェル￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2027-02-08"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "b5be44102ba4",
+      "session_id": "5aece6b001e8",
+      "title": "夜明けのヴィジェル￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2027-02-15"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "b7c881b03710",
+      "session_id": "5aece6b001e8",
+      "title": "夜明けのヴィジェル￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2027-02-22"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "37e1fdd09eed",
+      "session_id": "5aece6b001e8",
+      "title": "夜明けのヴィジェル￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2027-02-21"
+      ],
+      "all_day": false,
+      "start_time": "13:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "a0efc1a2c710",
+      "session_id": "c8c11136e8b7",
+      "title": "奇天烈探偵倶楽部",
+      "tag": "PL",
+      "dates": [
+        "2027-04-03"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "54a986dfd0e5",
+      "session_id": "c8c11136e8b7",
+      "title": "奇天烈探偵倶楽部",
+      "tag": "PL",
+      "dates": [
+        "2027-04-04"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "eaa866b0ee4c",
+      "session_id": "c8c11136e8b7",
+      "title": "奇天烈探偵倶楽部",
+      "tag": "PL",
+      "dates": [
+        "2027-04-11"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "3a44312757ee",
+      "session_id": "c8c11136e8b7",
+      "title": "奇天烈探偵倶楽部",
+      "tag": "PL",
+      "dates": [
+        "2027-04-17"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "0e2b4bc931e8",
+      "session_id": "c8c11136e8b7",
+      "title": "奇天烈探偵倶楽部",
+      "tag": "PL",
+      "dates": [
+        "2027-04-18"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "b71777005a08",
+      "session_id": "c8c11136e8b7",
+      "title": "奇天烈探偵倶楽部",
+      "tag": "PL",
+      "dates": [
+        "2027-04-25"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "bf3b2d157766",
+      "session_id": "c8c11136e8b7",
+      "title": "奇天烈探偵倶楽部",
+      "tag": "PL",
+      "dates": [
+        "2027-04-12"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "b78b5b28a572",
+      "session_id": "c8c11136e8b7",
+      "title": "奇天烈探偵倶楽部",
+      "tag": "PL",
+      "dates": [
+        "2027-04-13"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "a0fbef8d1e18",
+      "session_id": "c8c11136e8b7",
+      "title": "奇天烈探偵倶楽部",
+      "tag": "PL",
+      "dates": [
+        "2027-04-16"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "12e6de028d1a",
+      "session_id": "c8c11136e8b7",
+      "title": "奇天烈探偵倶楽部",
+      "tag": "PL",
+      "dates": [
+        "2027-04-19"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "57184b51bd80",
+      "session_id": "c8c11136e8b7",
+      "title": "奇天烈探偵倶楽部",
+      "tag": "PL",
+      "dates": [
+        "2027-04-22"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "e6602f4b323e",
+      "session_id": "c8c11136e8b7",
+      "title": "奇天烈探偵倶楽部",
+      "tag": "PL",
+      "dates": [
+        "2027-04-23"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "53ae400dd58b",
+      "session_id": "c8c11136e8b7",
+      "title": "奇天烈探偵倶楽部",
+      "tag": "PL",
+      "dates": [
+        "2027-04-26"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "051239c6d8d9",
+      "session_id": "c8c11136e8b7",
+      "title": "奇天烈探偵倶楽部",
+      "tag": "PL",
+      "dates": [
+        "2027-04-27"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "a6780b05a9ee",
+      "session_id": "c8c11136e8b7",
+      "title": "奇天烈探偵倶楽部",
+      "tag": "PL",
+      "dates": [
+        "2027-04-28"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "e9c45257f1f9",
+      "session_id": "c8c11136e8b7",
+      "title": "奇天烈探偵倶楽部",
+      "tag": "PL",
+      "dates": [
+        "2027-04-30"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "a126315d2f31",
+      "session_id": "eb1258123356",
+      "title": "奇天烈探偵倶楽部 事前導入",
+      "tag": "PL",
+      "dates": [
+        "2026-11-21"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "18:00",
+      "end_next_day": false,
+      "is_backup_date": false
+    },
+    {
+      "id": "055afc25ee88",
+      "session_id": "055afc25ee88",
+      "title": "×",
+      "tag": "×",
+      "dates": [
+        "2027-03-21"
+      ],
+      "all_day": true,
+      "start_time": "",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "all_day"
+    },
+    {
+      "id": "641fd14b59bb",
+      "session_id": "641fd14b59bb",
+      "title": "×",
+      "tag": "×",
+      "dates": [
+        "2027-02-07"
+      ],
+      "all_day": true,
+      "start_time": "",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "all_day"
+    },
+    {
+      "id": "be6427e480f0",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-07-02"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "schedule_note": "事前導入",
+      "blocked_period": "night"
+    },
+    {
+      "id": "cd744f2a9729",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-07-04"
+      ],
+      "all_day": false,
+      "start_time": "13:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "day"
+    },
+    {
+      "id": "b9533c9b84ce",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-07-06"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "d45995080b58",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-07-07"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "c4ff2d556224",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-07-08"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "7c3707b7b287",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-07-11"
+      ],
+      "all_day": false,
+      "start_time": "13:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "day"
+    },
+    {
+      "id": "2a1d1ea68af6",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-07-13"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "06334b891557",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-07-14"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "1a8e8c334885",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-07-15"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "a5e109ef58e2",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-07-18"
+      ],
+      "all_day": false,
+      "start_time": "13:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "day"
+    },
+    {
+      "id": "ab44c1be2b39",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-07-20"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "cbe197c5204f",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-07-21"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "345fed6a8178",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-07-22"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "5debecdb85b6",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-07-25"
+      ],
+      "all_day": false,
+      "start_time": "13:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "day"
+    },
+    {
+      "id": "e2acef02ac6f",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-07-27"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "a544f525383d",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-07-28"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "a0d4f72500dd",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-07-29"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "dbaf655836fc",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-08-03"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "8e64e493fd92",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-08-04"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "9d475b0ccfe8",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-08-05"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "cada107d1560",
+      "session_id": "a6b3410f272e",
+      "title": "町葬屋怪異譚",
+      "tag": "PL",
+      "dates": [
+        "2027-08-06"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "8a7cc5356122",
+      "session_id": "7a7c81dfc017",
+      "title": "青白い馬",
+      "tag": "PL",
+      "dates": [
+        "2026-11-25"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "82718bc35554",
+      "session_id": "7a7c81dfc017",
+      "title": "青白い馬",
+      "tag": "PL",
+      "dates": [
+        "2026-11-26"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "1463f4c22b35",
+      "session_id": "1463f4c22b35",
+      "title": "×",
+      "tag": "×",
+      "dates": [
+        "2026-10-11"
+      ],
+      "all_day": true,
+      "start_time": "",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "all_day"
+    },
+    {
+      "id": "6d01714b74f4",
+      "session_id": "6d01714b74f4",
+      "title": "昼×",
+      "tag": "×",
+      "dates": [
+        "2027-02-28"
+      ],
+      "all_day": false,
+      "start_time": "13:00",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "day"
+    },
+    {
+      "id": "8d95c1424395",
+      "session_id": "8d95c1424395",
+      "title": "×",
+      "tag": "×",
+      "dates": [
+        "2026-11-18"
+      ],
+      "all_day": true,
+      "start_time": "",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "all_day"
+    },
+    {
+      "id": "e7ffe4e18fdd",
+      "session_id": "65329c7b3749",
+      "title": "Pèttirosso!",
+      "tag": "PL",
+      "dates": [
+        "2027-01-05"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "schedule_note": "事前導入",
+      "blocked_period": "night"
+    },
+    {
+      "id": "6e1288e66e89",
+      "session_id": "65329c7b3749",
+      "title": "Pèttirosso!",
+      "tag": "PL",
+      "dates": [
+        "2027-01-08"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "112006d9e411",
+      "session_id": "65329c7b3749",
+      "title": "Pèttirosso!",
+      "tag": "PL",
+      "dates": [
+        "2027-01-09"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "all_day"
+    },
+    {
+      "id": "c255d006e00f",
+      "session_id": "65329c7b3749",
+      "title": "Pèttirosso!",
+      "tag": "PL",
+      "dates": [
+        "2027-01-18"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "2a72a1a525c8",
+      "session_id": "65329c7b3749",
+      "title": "Pèttirosso!",
+      "tag": "PL",
+      "dates": [
+        "2027-01-19"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "70ae349748f4",
+      "session_id": "65329c7b3749",
+      "title": "Pèttirosso!",
+      "tag": "PL",
+      "dates": [
+        "2027-01-22"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "b0e001dafb18",
+      "session_id": "65329c7b3749",
+      "title": "Pèttirosso!",
+      "tag": "PL",
+      "dates": [
+        "2027-01-25"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "94f5df5bd95c",
+      "session_id": "65329c7b3749",
+      "title": "Pèttirosso!",
+      "tag": "PL",
+      "dates": [
+        "2027-01-26"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "ea8b7f4141fa",
+      "session_id": "65329c7b3749",
+      "title": "Pèttirosso!",
+      "tag": "PL",
+      "dates": [
+        "2027-01-29"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "720263136b27",
+      "session_id": "65329c7b3749",
+      "title": "Pèttirosso!",
+      "tag": "PL",
+      "dates": [
+        "2027-02-02"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "ebf466646c08",
+      "session_id": "65329c7b3749",
+      "title": "Pèttirosso!",
+      "tag": "PL",
+      "dates": [
+        "2027-02-06"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "cb410f06e7f5",
+      "session_id": "65329c7b3749",
+      "title": "Pèttirosso!",
+      "tag": "PL",
+      "dates": [
+        "2027-02-09"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "7fa44684a55b",
+      "session_id": "65329c7b3749",
+      "title": "Pèttirosso!",
+      "tag": "PL",
+      "dates": [
+        "2027-02-18"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "53d9b5b90046",
+      "session_id": "65329c7b3749",
+      "title": "Pèttirosso!",
+      "tag": "PL",
+      "dates": [
+        "2027-02-19"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "2cdd31a7ab6d",
+      "session_id": "65329c7b3749",
+      "title": "Pèttirosso!",
+      "tag": "PL",
+      "dates": [
+        "2027-02-20"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "f139d4e17f5d",
+      "session_id": "65329c7b3749",
+      "title": "Pèttirosso!",
+      "tag": "PL",
+      "dates": [
+        "2027-02-25"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "fa1609e14e77",
+      "session_id": "65329c7b3749",
+      "title": "Pèttirosso!",
+      "tag": "PL",
+      "dates": [
+        "2027-02-27"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "fccc99a7c277",
+      "session_id": "fccc99a7c277",
+      "title": "昼×",
+      "tag": "×",
+      "dates": [
+        "2026-09-21"
+      ],
+      "all_day": false,
+      "start_time": "13:00",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "day"
+    },
+    {
+      "id": "aa343bde051a",
+      "session_id": "aa343bde051a",
+      "title": "夜×",
+      "tag": "×",
+      "dates": [
+        "2026-09-30"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "2072f859b1c2",
+      "session_id": "2072f859b1c2",
+      "title": "×",
+      "tag": "×",
+      "dates": [
+        "2026-10-04"
+      ],
+      "all_day": true,
+      "start_time": "",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "all_day"
+    },
+    {
+      "id": "489c44746142",
+      "session_id": "489c44746142",
+      "title": "夜×",
+      "tag": "×",
+      "dates": [
+        "2026-10-01"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "f2e3ebf7a408",
+      "session_id": "f2e3ebf7a408",
+      "title": "×",
+      "tag": "×",
+      "dates": [
+        "2026-10-19"
+      ],
+      "all_day": true,
+      "start_time": "",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "all_day"
+    },
+    {
+      "id": "904e6ed421c5",
+      "session_id": "25d3ebe4aa4e",
+      "title": "AE￤13陣",
+      "tag": "GM",
+      "dates": [
+        "2027-01-21"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "ad6cf2d4717b",
+      "session_id": "25d3ebe4aa4e",
+      "title": "AE￤13陣",
+      "tag": "GM",
+      "dates": [
+        "2027-01-27"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "0dcd6752f3f3",
+      "session_id": "25d3ebe4aa4e",
+      "title": "AE￤13陣",
+      "tag": "GM",
+      "dates": [
+        "2027-01-28"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "c550cf257c27",
+      "session_id": "25d3ebe4aa4e",
+      "title": "AE￤13陣",
+      "tag": "GM",
+      "dates": [
+        "2027-01-30"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "abb7202b8d91",
+      "session_id": "25d3ebe4aa4e",
+      "title": "AE￤13陣",
+      "tag": "GM",
+      "dates": [
+        "2027-01-31"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": true,
+      "blocked_period": "night"
+    },
+    {
+      "id": "d59220b027e0",
+      "session_id": "03c9ece78c33",
+      "title": "AE継続",
+      "tag": "GM",
+      "dates": [
+        "2027-04-05"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "2b5b19bc0c47",
+      "session_id": "03c9ece78c33",
+      "title": "AE継続",
+      "tag": "GM",
+      "dates": [
+        "2027-04-07"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "252e13827581",
+      "session_id": "03c9ece78c33",
+      "title": "AE継続",
+      "tag": "GM",
+      "dates": [
+        "2027-04-09"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "a31c628bb788",
+      "session_id": "03c9ece78c33",
+      "title": "AE継続",
+      "tag": "GM",
+      "dates": [
+        "2027-04-14"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "628d04321135",
+      "session_id": "03c9ece78c33",
+      "title": "AE継続",
+      "tag": "GM",
+      "dates": [
+        "2027-04-15"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "8eb52c9cfbd0",
+      "session_id": "8eb52c9cfbd0",
+      "title": "夜×",
+      "tag": "×",
+      "dates": [
+        "2026-10-05"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "fd3e62e1bad0",
+      "session_id": "c4e38f8438a3",
+      "title": "ミノタウロスの証人￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-29"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "e3354b16379b",
+      "session_id": "c4e38f8438a3",
+      "title": "ミノタウロスの証人￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-30"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "18:00",
+      "end_next_day": false,
+      "is_backup_date": false
+    },
+    {
+      "id": "da5b71affc6f",
+      "session_id": "c4e38f8438a3",
+      "title": "ミノタウロスの証人￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2027-01-02"
+      ],
+      "all_day": false,
+      "start_time": "13:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "350648f43ee2",
+      "session_id": "c4e38f8438a3",
+      "title": "ミノタウロスの証人￤1陣",
+      "tag": "GM",
+      "dates": [
+        "2027-01-03"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "c3473cc8618d",
+      "session_id": "313ab3351bb9",
+      "title": "瞑瞑館殺人事件",
+      "tag": "PL",
+      "dates": [
+        "2027-03-10"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "82d0ade07361",
+      "session_id": "313ab3351bb9",
+      "title": "瞑瞑館殺人事件",
+      "tag": "PL",
+      "dates": [
+        "2027-03-11"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "239688d9dfbe",
+      "session_id": "313ab3351bb9",
+      "title": "瞑瞑館殺人事件",
+      "tag": "PL",
+      "dates": [
+        "2027-03-13"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "51fbec741b2b",
+      "session_id": "313ab3351bb9",
+      "title": "瞑瞑館殺人事件",
+      "tag": "PL",
+      "dates": [
+        "2027-03-18"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "b4d6a0980e97",
+      "session_id": "313ab3351bb9",
+      "title": "瞑瞑館殺人事件",
+      "tag": "PL",
+      "dates": [
+        "2027-03-26"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "0326272195cd",
+      "session_id": "313ab3351bb9",
+      "title": "瞑瞑館殺人事件",
+      "tag": "PL",
+      "dates": [
+        "2027-03-27"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "2e4fca5c2c40",
+      "session_id": "313ab3351bb9",
+      "title": "瞑瞑館殺人事件",
+      "tag": "PL",
+      "dates": [
+        "2027-03-29"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": true,
+      "blocked_period": "night"
+    },
+    {
+      "id": "9c43d05882a4",
+      "session_id": "e875479b6152",
+      "title": "ADAMS FRUSTRATION",
+      "tag": "PL",
+      "dates": [
+        "2026-11-14"
+      ],
+      "all_day": false,
+      "start_time": "13:00",
+      "end_time": "20:00",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "day"
+    },
+    {
+      "id": "fda21ec90937",
+      "session_id": "acb91c779f56",
+      "title": "秘湯と逃避欲",
+      "tag": "GM",
+      "dates": [
+        "2027-02-11"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "d7c645891c9a",
+      "session_id": "acb91c779f56",
+      "title": "秘湯と逃避欲",
+      "tag": "GM",
+      "dates": [
+        "2027-02-12"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "56be949c7c86",
+      "session_id": "acb91c779f56",
+      "title": "秘湯と逃避欲",
+      "tag": "GM",
+      "dates": [
+        "2027-02-13"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "05e1f88d5057",
+      "session_id": "acb91c779f56",
+      "title": "秘湯と逃避欲",
+      "tag": "GM",
+      "dates": [
+        "2027-02-16"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "4dbcb35b81d7",
+      "session_id": "acb91c779f56",
+      "title": "秘湯と逃避欲",
+      "tag": "GM",
+      "dates": [
+        "2027-02-17"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "c110e352924a",
+      "session_id": "acb91c779f56",
+      "title": "秘湯と逃避欲",
+      "tag": "GM",
+      "dates": [
+        "2027-02-23"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "4e823f574e2a",
+      "session_id": "acb91c779f56",
+      "title": "秘湯と逃避欲",
+      "tag": "GM",
+      "dates": [
+        "2027-02-24"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "cbd40b2a6445",
+      "session_id": "cbd40b2a6445",
+      "title": "×",
+      "tag": "×",
+      "dates": [
+        "2027-01-16"
+      ],
+      "all_day": true,
+      "start_time": "",
+      "end_time": "",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "all_day"
+    },
+    {
+      "id": "8293a8052ef8",
+      "session_id": "58d191226a3a",
+      "title": "四季送り学園",
+      "tag": "PL",
+      "dates": [
+        "2027-03-02"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "a31e0d456e62",
+      "session_id": "58d191226a3a",
+      "title": "四季送り学園",
+      "tag": "PL",
+      "dates": [
+        "2027-03-03"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "804155d997bc",
+      "session_id": "58d191226a3a",
+      "title": "四季送り学園",
+      "tag": "PL",
+      "dates": [
+        "2027-03-07"
+      ],
+      "all_day": false,
+      "start_time": "13:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "day"
+    },
+    {
+      "id": "e034fcc296fe",
+      "session_id": "58d191226a3a",
+      "title": "四季送り学園",
+      "tag": "PL",
+      "dates": [
+        "2027-03-09"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "2ca7bfb7b5a1",
+      "session_id": "58d191226a3a",
+      "title": "四季送り学園",
+      "tag": "PL",
+      "dates": [
+        "2027-03-14"
+      ],
+      "all_day": false,
+      "start_time": "13:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "day"
+    },
+    {
+      "id": "7fc5cb4cc117",
+      "session_id": "58d191226a3a",
+      "title": "四季送り学園",
+      "tag": "PL",
+      "dates": [
+        "2027-03-16"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "95b2f2f48c58",
+      "session_id": "58d191226a3a",
+      "title": "四季送り学園",
+      "tag": "PL",
+      "dates": [
+        "2027-03-17"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "a918b409ed11",
+      "session_id": "58d191226a3a",
+      "title": "四季送り学園",
+      "tag": "PL",
+      "dates": [
+        "2027-03-23"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "cdfdd220bf0f",
+      "session_id": "58d191226a3a",
+      "title": "四季送り学園",
+      "tag": "PL",
+      "dates": [
+        "2027-03-24"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "03e7589b34e5",
+      "session_id": "58d191226a3a",
+      "title": "四季送り学園",
+      "tag": "PL",
+      "dates": [
+        "2027-03-30"
+      ],
+      "all_day": false,
+      "start_time": "21:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    },
+    {
+      "id": "d302cc21f650",
+      "session_id": "920c69dfdea4",
+      "title": "MAGGY 889￤4陣",
+      "tag": "GM",
+      "dates": [
+        "2026-11-17"
+      ],
+      "all_day": false,
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "day"
+    },
+    {
+      "id": "5380d2ef04a8",
+      "session_id": "920c69dfdea4",
+      "title": "MAGGY 889￤4陣",
+      "tag": "GM",
+      "dates": [
+        "2026-11-25"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "18:00",
+      "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "all_day"
+    },
+    {
+      "id": "f879ac65a1bf",
+      "session_id": "610801172cc9",
+      "title": "MAGGY 889￤5陣",
+      "tag": "GM",
+      "dates": [
+        "2026-11-26"
+      ],
+      "all_day": false,
+      "start_time": "10:00",
+      "end_time": "18:00",
+      "end_next_day": false,
+      "is_backup_date": false
+    },
+    {
+      "id": "a114d6bc3b1d",
+      "session_id": "f44f51d2966d",
+      "title": "ドゥマルデからのささげもの",
+      "tag": "PL",
+      "dates": [
+        "2026-12-12"
+      ],
+      "all_day": false,
+      "start_time": "13:00",
+      "end_time": "24:00",
+      "end_next_day": true,
+      "is_backup_date": false
+    }
+  ]
+}
