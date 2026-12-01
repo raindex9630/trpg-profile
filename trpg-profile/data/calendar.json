@@ -2948,6 +2948,35 @@
       "start_time": "10:00",
       "end_time": "18:00",
       "end_next_day": false,
+      "is_backup_date": false,
+      "blocked_period": "all_day"
+    },
+    {
+      "id": "4f8582835589",
+      "session_id": "610801172cc9",
+      "title": "MAGGY 889￤5陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-09"
+      ],
+      "all_day": false,
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "end_next_day": false,
+      "is_backup_date": false
+    },
+    {
+      "id": "6f3e27a0f1c7",
+      "session_id": "610801172cc9",
+      "title": "MAGGY 889￤5陣",
+      "tag": "GM",
+      "dates": [
+        "2026-12-16"
+      ],
+      "all_day": false,
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "end_next_day": false,
       "is_backup_date": false
     },
     {
