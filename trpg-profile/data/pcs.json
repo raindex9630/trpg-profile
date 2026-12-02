@@ -18,6 +18,12 @@
                 "ho": "PC2",
                 "end": "END 5",
                 "is_if": false
+            },
+            {
+                "title": "ドゥマルデからのささげもの",
+                "ho": "",
+                "end": "予定",
+                "is_if": false
             }
         ],
         "arts": [],
@@ -37,7 +43,14 @@
             "height": "",
             "job": ""
         },
-        "passed_scenarios": [],
+        "passed_scenarios": [
+            {
+                "title": "Pèttirosso!",
+                "ho": "HO4 もう一つのファミリーの構成員",
+                "end": "予定",
+                "is_if": false
+            }
+        ],
         "arts": [],
         "is_hidden": false,
         "created_at": "2026-12-02"
@@ -55,7 +68,14 @@
             "height": "",
             "job": ""
         },
-        "passed_scenarios": [],
+        "passed_scenarios": [
+            {
+                "title": "町葬屋怪異譚",
+                "ho": "HO4 請負人",
+                "end": "予定",
+                "is_if": false
+            }
+        ],
         "arts": [],
         "is_hidden": false,
         "created_at": "2026-12-02"
@@ -73,7 +93,14 @@
             "height": "",
             "job": ""
         },
-        "passed_scenarios": [],
+        "passed_scenarios": [
+            {
+                "title": "奇天烈探偵倶楽部",
+                "ho": "HO3 女中",
+                "end": "予定",
+                "is_if": false
+            }
+        ],
         "arts": [],
         "is_hidden": false,
         "created_at": "2026-12-02",
@@ -205,6 +232,12 @@
                 "ho": "",
                 "end": "END B-1",
                 "is_if": false
+            },
+            {
+                "title": "ワンコインワンコ",
+                "ho": "",
+                "end": "予定",
+                "is_if": false
             }
         ],
         "arts": [],
@@ -241,8 +274,8 @@
         "id": "077",
         "name": "Alula Cielo",
         "ruby": "アルラ・チェーロ",
-        "image_icon": "",
-        "image_main": "",
+        "image_icon": "data/assets/pcs/077/icon/アイコン01-1.png",
+        "image_main": "data/assets/pcs/077/main/立ち絵01.png",
         "images_diff": [],
         "profile": {
             "gender": "女性",
@@ -254,7 +287,7 @@
             {
                 "title": "空の青さの掴み方",
                 "ho": "HO2 新都市の迷子",
-                "end": "予定",
+                "end": "END B-3",
                 "is_if": false
             }
         ],
@@ -771,6 +804,12 @@
                 "title": "Nu11:Reca11",
                 "ho": "",
                 "end": "END 1",
+                "is_if": true
+            },
+            {
+                "title": "青白い馬",
+                "ho": "",
+                "end": "END A",
                 "is_if": true
             }
         ],
@@ -2540,6 +2579,12 @@
                 "title": "皿とは言わず地獄まで",
                 "ho": "",
                 "end": "END 2",
+                "is_if": false
+            },
+            {
+                "title": "瞑瞑館殺人事件",
+                "ho": "HO3 汝、その命を脅かされしもの",
+                "end": "予定",
                 "is_if": false
             }
         ],
