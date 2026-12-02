@@ -921,10 +921,6 @@
         "label": "12月",
         "items": [
           {
-            "title": "MAGIC JEWEL　1陣",
-            "role": "KP"
-          },
-          {
             "title": "MAGGY 889　4陣",
             "role": "KP"
           },
@@ -1011,6 +1007,15 @@
           {
             "title": "タイトル未定　1陣",
             "role": "KP"
+          }
+        ]
+      },
+      {
+        "label": "5月",
+        "items": [
+          {
+            "title": "渡る世間は殺人鬼ばかり（予定）",
+            "role": "HO2"
           }
         ]
       },
