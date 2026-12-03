@@ -908,10 +908,6 @@
             "role": "KP"
           },
           {
-            "title": "MAGGY 889　4陣",
-            "role": "KP"
-          },
-          {
             "title": "MAGGY 889　5陣",
             "role": "KP"
           }
@@ -920,10 +916,6 @@
       {
         "label": "12月",
         "items": [
-          {
-            "title": "MAGGY 889　4陣",
-            "role": "KP"
-          },
           {
             "title": "MAGGY 889　5陣",
             "role": "KP"
@@ -1663,7 +1655,7 @@
             },
             {
               "title": "MAGGY 889",
-              "count": "2"
+              "count": "3"
             },
             {
               "title": "Naming the Blood",
