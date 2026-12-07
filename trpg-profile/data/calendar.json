@@ -2,7 +2,7 @@
   "version": 1,
   "calendar_name": "卓予定カレンダー",
   "description": "GM・PL予定と、仮押さえ・参加不可の日を共有しています。",
-  "updated_at": "2026-12-07 16:38",
+  "updated_at": "2026-12-07 16:40",
   "monthly_notes": {
     "2026-08": "×",
     "2026-09": "×",
@@ -3038,7 +3038,7 @@
     {
       "id": "3b414323b7de",
       "session_id": "36ef0d8648d9",
-      "title": "アンティキティラ",
+      "title": "600 depth アンティキティラ",
       "tag": "PL",
       "dates": [
         "2027-08-12"
@@ -3047,12 +3047,13 @@
       "start_time": "21:30",
       "end_time": "24:00",
       "end_next_day": true,
-      "is_backup_date": false
+      "is_backup_date": false,
+      "blocked_period": "night"
     },
     {
       "id": "063e816767f0",
       "session_id": "36ef0d8648d9",
-      "title": "アンティキティラ",
+      "title": "600 depth アンティキティラ",
       "tag": "PL",
       "dates": [
         "2027-08-13"
@@ -3061,12 +3062,13 @@
       "start_time": "21:30",
       "end_time": "24:00",
       "end_next_day": true,
-      "is_backup_date": false
+      "is_backup_date": false,
+      "blocked_period": "night"
     },
     {
       "id": "858526e3acbd",
       "session_id": "36ef0d8648d9",
-      "title": "アンティキティラ",
+      "title": "600 depth アンティキティラ",
       "tag": "PL",
       "dates": [
         "2027-08-18"
@@ -3075,12 +3077,13 @@
       "start_time": "21:30",
       "end_time": "24:00",
       "end_next_day": true,
-      "is_backup_date": false
+      "is_backup_date": false,
+      "blocked_period": "night"
     },
     {
       "id": "8bcdf7dc9b3c",
       "session_id": "36ef0d8648d9",
-      "title": "アンティキティラ",
+      "title": "600 depth アンティキティラ",
       "tag": "PL",
       "dates": [
         "2027-08-19"
@@ -3089,12 +3092,13 @@
       "start_time": "21:30",
       "end_time": "24:00",
       "end_next_day": true,
-      "is_backup_date": false
+      "is_backup_date": false,
+      "blocked_period": "night"
     },
     {
       "id": "d028f13fae16",
       "session_id": "36ef0d8648d9",
-      "title": "アンティキティラ",
+      "title": "600 depth アンティキティラ",
       "tag": "PL",
       "dates": [
         "2027-08-20"
@@ -3103,7 +3107,8 @@
       "start_time": "21:30",
       "end_time": "24:00",
       "end_next_day": true,
-      "is_backup_date": false
+      "is_backup_date": false,
+      "blocked_period": "night"
     }
   ]
 }
