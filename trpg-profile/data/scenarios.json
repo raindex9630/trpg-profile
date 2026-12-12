@@ -291,6 +291,12 @@
               "favorite_ho": false
             },
             {
+              "title": "ドゥマルデからのささげもの",
+              "ho": "",
+              "favorite": false,
+              "favorite_ho": false
+            },
+            {
               "title": "とろどろ",
               "ho": "",
               "favorite": false
@@ -921,10 +927,6 @@
             "role": "KP"
           },
           {
-            "title": "ドゥマルデからのささげもの",
-            "role": "PL"
-          },
-          {
             "title": "ミノタウロスの証人　1陣",
             "role": "KP"
           }
@@ -1030,6 +1032,10 @@
           {
             "title": "町葬屋怪異譚",
             "role": "HO4 請負人"
+          },
+          {
+            "title": "600 depth アンティキティラ",
+            "role": "PL"
           }
         ]
       }
