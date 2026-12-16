@@ -912,20 +912,12 @@
           {
             "title": "MAGIC JEWEL　1陣",
             "role": "KP"
-          },
-          {
-            "title": "MAGGY 889　5陣",
-            "role": "KP"
           }
         ]
       },
       {
         "label": "12月",
         "items": [
-          {
-            "title": "MAGGY 889　5陣",
-            "role": "KP"
-          },
           {
             "title": "ミノタウロスの証人　1陣",
             "role": "KP"
@@ -1665,7 +1657,7 @@
             },
             {
               "title": "MAGGY 889",
-              "count": "3"
+              "count": "4"
             },
             {
               "title": "Naming the Blood",
