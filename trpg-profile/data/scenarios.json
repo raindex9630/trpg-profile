@@ -908,12 +908,7 @@
     "months": [
       {
         "label": "現行",
-        "items": [
-          {
-            "title": "MAGIC JEWEL　1陣",
-            "role": "KP"
-          }
-        ]
+        "items": []
       },
       {
         "label": "12月",
@@ -1707,7 +1702,7 @@
             },
             {
               "title": "MAGIC JEWEL",
-              "count": "1"
+              "count": "2"
             },
             {
               "title": "イリーガル・リリーフ",
