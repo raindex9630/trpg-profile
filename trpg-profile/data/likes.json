@@ -75,6 +75,7 @@
             "AE",
             "AreAy",
             "MAGGY889",
+            "MINERVA",
             "NapFrappe",
             "Sibyl-シビュラ-",
             "SSS.S",
@@ -148,6 +149,12 @@
                         "title": "人間失覚殺人癖",
                         "hos": [
                             "HO2 ダス・ゲマイネ"
+                        ]
+                    },
+                    {
+                        "title": "MINERVA",
+                        "hos": [
+                            "HO3"
                         ]
                     }
                 ]
