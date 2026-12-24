@@ -585,6 +585,12 @@
               "favorite_ho": false
             },
             {
+              "title": "MINERVA",
+              "ho": "HO3",
+              "favorite": true,
+              "favorite_ho": true
+            },
+            {
               "title": "ONE ONE ONE",
               "ho": "HO B",
               "favorite": false,
