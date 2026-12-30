@@ -1711,7 +1711,7 @@
       "start_time": "21:00",
       "end_time": "24:00",
       "end_next_day": true,
-      "is_backup_date": false,
+      "is_backup_date": true,
       "blocked_period": "night"
     },
     {
