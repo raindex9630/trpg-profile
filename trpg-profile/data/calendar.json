@@ -2,7 +2,7 @@
   "version": 1,
   "calendar_name": "卓予定カレンダー",
   "description": "GM・PL予定と、仮押さえ・参加不可の日を共有しています。",
-  "updated_at": "2027-01-01 16:55",
+  "updated_at": "2027-01-01 18:28",
   "monthly_notes": {
     "2026-08": "×",
     "2026-09": "×",
@@ -2016,21 +2016,6 @@
       "blocked_period": "all_day"
     },
     {
-      "id": "904e6ed421c5",
-      "session_id": "25d3ebe4aa4e",
-      "title": "AE￤13陣",
-      "tag": "GM",
-      "dates": [
-        "2027-01-21"
-      ],
-      "all_day": false,
-      "start_time": "21:00",
-      "end_time": "24:00",
-      "end_next_day": true,
-      "is_backup_date": false,
-      "blocked_period": "night"
-    },
-    {
       "id": "ad6cf2d4717b",
       "session_id": "25d3ebe4aa4e",
       "title": "AE￤13陣",
@@ -2072,7 +2057,8 @@
       "start_time": "10:00",
       "end_time": "24:00",
       "end_next_day": true,
-      "is_backup_date": false
+      "is_backup_date": false,
+      "blocked_period": "all_day"
     },
     {
       "id": "abb7202b8d91",
