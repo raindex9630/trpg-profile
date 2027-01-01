@@ -873,7 +873,8 @@
       "start_time": "21:30",
       "end_time": "25:00",
       "end_next_day": true,
-      "is_backup_date": false
+      "is_backup_date": false,
+      "blocked_period": "night"
     },
     {
       "id": "a2821d25d1cd",
@@ -887,7 +888,8 @@
       "start_time": "21:30",
       "end_time": "25:00",
       "end_next_day": true,
-      "is_backup_date": false
+      "is_backup_date": false,
+      "blocked_period": "night"
     },
     {
       "id": "ca9baea00bb4",
@@ -901,7 +903,8 @@
       "start_time": "21:30",
       "end_time": "25:00",
       "end_next_day": true,
-      "is_backup_date": false
+      "is_backup_date": false,
+      "blocked_period": "night"
     },
     {
       "id": "12f01db5fb86",
@@ -915,7 +918,8 @@
       "start_time": "21:30",
       "end_time": "25:00",
       "end_next_day": true,
-      "is_backup_date": false
+      "is_backup_date": false,
+      "blocked_period": "night"
     },
     {
       "id": "74a473589e38",
@@ -924,6 +928,21 @@
       "tag": "PL",
       "dates": [
         "2027-01-20"
+      ],
+      "all_day": false,
+      "start_time": "21:30",
+      "end_time": "25:00",
+      "end_next_day": true,
+      "is_backup_date": false,
+      "blocked_period": "night"
+    },
+    {
+      "id": "74a6ed33d89a",
+      "session_id": "ff23ea68e139",
+      "title": "ハッピーエンドは君が殺した",
+      "tag": "PL",
+      "dates": [
+        "2027-01-21"
       ],
       "all_day": false,
       "start_time": "21:30",
