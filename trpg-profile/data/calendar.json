@@ -2,7 +2,7 @@
   "version": 1,
   "calendar_name": "卓予定カレンダー",
   "description": "GM・PL予定と、仮押さえ・参加不可の日を共有しています。",
-  "updated_at": "2027-01-01 18:28",
+  "updated_at": "2027-01-01 23:00",
   "monthly_notes": {
     "2026-08": "×",
     "2026-09": "×",
@@ -1731,7 +1731,8 @@
       "start_time": "21:00",
       "end_time": "24:00",
       "end_next_day": true,
-      "is_backup_date": true,
+      "is_backup_date": false,
+      "schedule_note": "事前導入",
       "blocked_period": "night"
     },
     {
